@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="GalaxyGAN — generate synthetic galaxies using a trained neural network directly in your browser.">
+  <title>GalaxyGAN | Synthetic Galaxy Generator</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="vendor/tf.min.js"></script>
+  <script defer src="model.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <main class="shell">
+    <header class="header">
+      <div class="brand"><span class="mark" aria-hidden="true">✦</span> GalaxyGAN</div>
+      <a href="#about" class="header-link">About the model</a>
+    </header>
+    <section class="hero">
+      <div class="hero-copy">
+        <h1>Generate synthetic<br>galaxies.</h1>
+        <p>Generate 256 × 256 synthetic galaxy images from an original trained GAN, entirely on your device.</p>
+      </div>
+      <div class="hero-art" aria-hidden="true"><img src="examples/galaxy-42-02.png" alt=""></div>
+    </section>
+    <section class="workspace" aria-label="Galaxy generator">
+      <aside class="panel controls">
+        <h2>Generate</h2>
+        <form id="form">
+          <label for="count">Number of galaxies</label>
+          <select id="count" name="count">
+            <option value="1">1 image</option>
+            <option value="2">2 images</option>
+            <option value="3">3 images</option>
+            <option value="4">4 images</option>
+          </select>
+          <label for="seed">Random seed <span class="muted">(optional)</span></label>
+          <div class="seed-row">
+            <input id="seed" type="number" placeholder="Random" min="0" max="4294967295" step="1" inputmode="numeric">
+            <button class="secondary" type="button" id="randomize" title="Choose random seed" aria-label="Choose random seed">↻</button>
+          </div>
+          <p class="hint">Repeat a seed to recreate an image on the same browser backend.</p>
+          <button id="generate" class="primary" type="submit" disabled>Loading model…</button>
+        </form>
+        <div class="status" id="status" role="status" aria-live="polite">
+          <span class="dot"></span><div><strong id="status-title">Preparing your generator</strong><p id="status-text">Loading approximately 32 MB of trained weights on first visit.</p></div>
+        </div>
+        <dl class="specs"><div><dt>Resolution</dt><dd>256 × 256</dd></div><div><dt>Latent vector</dt><dd>100 dimensions</dd></div><div><dt>Execution</dt><dd id="backend">Browser</dd></div></dl>
+      </aside>
+      <section class="panel results">
+        <div class="results-head"><div><h2 id="results-title">Model examples</h2><p id="results-subtitle">Original model outputs · seed 42 (Python)</p></div><span class="count" id="results-count">4 images</span></div>
+        <div id="gallery" class="gallery" aria-live="polite">
+          <figure><img src="examples/galaxy-42-01.png" alt="Example synthetic galaxy 1"><figcaption>Example 01</figcaption></figure>
+          <figure><img src="examples/galaxy-42-02.png" alt="Example synthetic galaxy 2"><figcaption>Example 02</figcaption></figure>
+          <figure><img src="examples/galaxy-42-03.png" alt="Example synthetic galaxy 3"><figcaption>Example 03</figcaption></figure>
+          <figure><img src="examples/galaxy-42-04.png" alt="Example synthetic galaxy 4"><figcaption>Example 04</figcaption></figure>
+        </div>
+        <noscript><p>Enable JavaScript to generate new images. These examples were generated using the original model.</p></noscript>
+      </section>
+    </section>
+    <section id="about" class="about">
+      <h2>About the model</h2>
+      <p>Built from a TensorFlow/Keras generator trained in 2022. GalaxyGAN samples a 100-dimensional latent vector and runs dense layers, transposed convolutions and batch normalization using the original trained weights.</p>
+      <p>These are synthetic images, not telescope observations or scientifically validated simulations. Visible noise and artifacts come from the original model.</p>
+      <div class="footer"><span>TensorFlow.js · In-browser inference</span><span>No server-side generation</span></div>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,191 @@
+{
+  "format": "galaxygan-tfjs-weights-v1",
+  "sourceFramework": "TensorFlow 2.6.4",
+  "inputShape": [
+    null,
+    100
+  ],
+  "outputShape": [
+    null,
+    256,
+    256,
+    3
+  ],
+  "sha256": "c95830d63da46d76bc010ac2bbadb67f37a7c6127eca9a7f24f6b518e004b3fa",
+  "weightsManifest": [
+    {
+      "paths": [
+        "weights-01.bin",
+        "weights-02.bin",
+        "weights-03.bin",
+        "weights-04.bin",
+        "weights-05.bin",
+        "weights-06.bin",
+        "weights-07.bin",
+        "weights-08.bin"
+      ],
+      "weights": [
+        {
+          "name": "dense_6/kernel",
+          "shape": [
+            100,
+            65536
+          ],
+          "dtype": "float32"
+        },
+        {
+          "name": "batch_normalization_12/gamma",
+          "shape": [
+            65536
+          ],
+          "dtype": "float32"
+        },
+        {
+          "name": "batch_normalization_12/beta",
+          "shape": [
+            65536
+          ],
+          "dtype": "float32"
+        },
+        {
+          "name": "batch_normalization_12/moving_mean",
+          "shape": [
+            65536
+          ],
+          "dtype": "float32"
+        },
+        {
+          "name": "batch_normalization_12/moving_variance",
+          "shape": [
+            65536
+          ],
+          "dtype": "float32"
+        },
+        {
+          "name": "conv2d_transpose_12/kernel",
+          "shape": [
+            5,
+            5,
+            128,
+            256
+          ],
+          "dtype": "float32"
+        },
+        {
+          "name": "batch_normalization_13/gamma",
+          "shape": [
+            128
+          ],
+          "dtype": "float32"
+        },
+        {
+          "name": "batch_normalization_13/beta",
+          "shape": [
+            128
+          ],
+          "dtype": "float32"
+        },
+        {
+          "name": "batch_normalization_13/moving_mean",
+          "shape": [
+            128
+          ],
+          "dtype": "float32"
+        },
+        {
+          "name": "batch_normalization_13/moving_variance",
+          "shape": [
+            128
+          ],
+          "dtype": "float32"
+        },
+        {
+          "name": "conv2d_transpose_13/kernel",
+          "shape": [
+            5,
+            5,
+            128,
+            128
+          ],
+          "dtype": "float32"
+        },
+        {
+          "name": "batch_normalization_14/gamma",
+          "shape": [
+            128
+          ],
+          "dtype": "float32"
+        },
+        {
+          "name": "batch_normalization_14/beta",
+          "shape": [
+            128
+          ],
+          "dtype": "float32"
+        },
+        {
+          "name": "batch_normalization_14/moving_mean",
+          "shape": [
+            128
+          ],
+          "dtype": "float32"
+        },
+        {
+          "name": "batch_normalization_14/moving_variance",
+          "shape": [
+            128
+          ],
+          "dtype": "float32"
+        },
+        {
+          "name": "conv2d_transpose_14/kernel",
+          "shape": [
+            5,
+            5,
+            64,
+            128
+          ],
+          "dtype": "float32"
+        },
+        {
+          "name": "batch_normalization_15/gamma",
+          "shape": [
+            64
+          ],
+          "dtype": "float32"
+        },
+        {
+          "name": "batch_normalization_15/beta",
+          "shape": [
+            64
+          ],
+          "dtype": "float32"
+        },
+        {
+          "name": "batch_normalization_15/moving_mean",
+          "shape": [
+            64
+          ],
+          "dtype": "float32"
+        },
+        {
+          "name": "batch_normalization_15/moving_variance",
+          "shape": [
+            64
+          ],
+          "dtype": "float32"
+        },
+        {
+          "name": "conv2d_transpose_15/kernel",
+          "shape": [
+            5,
+            5,
+            3,
+            64
+          ],
+          "dtype": "float32"
+        }
+      ]
+    }
+  ]
+}
