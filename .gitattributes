@@ -1,0 +1,3 @@
+# The model is binary; prevent end-of-line conversion.
+galaxy_generator/*.pb binary
+galaxy_generator/variables/* binary
